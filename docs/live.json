@@ -481,17 +481,13 @@
    "signer_is_the_known_key": true
   }
  ],
- "seen": [
-  "3WyYZBEkzbKq95aMFyfS22dDUr55nNZZFK7P8VLbEj9T3hZDK3PAXXfx7aUb79vjPqgzrY5eYybUhNv9AzTFL8d9",
-  "4VbJacNCWKcaByhsYXirsusN5P1qYxNeSJD3GsVBsvamVrmiUBQDiCis8zQ35aX3i6XxJmYHJ57HydPWLBfHhUKp",
-  "3Hrv6mUPzfRPtuQYPPARTTtWuwgdKL2vCWp4GZNUxMPiA714zPH5U48xueAgDmYjBDUpF48yiggUUGWAr1c3JDKX"
- ],
- "runs": 251,
+ "seen": [],
+ "runs": 252,
  "transactions_read": 1570,
- "checked_at": "2026-12-06T01:44:09+00:00",
+ "checked_at": "2026-12-06T10:28:30+00:00",
  "endpoint": "Solami RPC",
  "new_this_run": {
-  "transactions": 3,
-  "settlements": 3
+  "transactions": 0,
+  "settlements": 0
  }
 }
