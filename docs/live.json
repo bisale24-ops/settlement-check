@@ -1,6 +1,42 @@
 {
  "settlements": [
   {
+   "signature": "3WyYZBEkzbKq95aMFyfS22dDUr55nNZZFK7P8VLbEj9T3hZDK3PAXXfx7aUb79vjPqgzrY5eYybUhNv9AzTFL8d9",
+   "instructions": [
+    "ResolveEventUsdc"
+   ],
+   "market": "4h4Dh3hCQ4havJppADjtDjfiWVVSSWnSHuWPLvQewstA",
+   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
+   "claimed": "world-crypto-coinbase",
+   "claims_uma": true,
+   "block_time": 1796513331,
+   "signer_is_the_known_key": true
+  },
+  {
+   "signature": "4VbJacNCWKcaByhsYXirsusN5P1qYxNeSJD3GsVBsvamVrmiUBQDiCis8zQ35aX3i6XxJmYHJ57HydPWLBfHhUKp",
+   "instructions": [
+    "SubmitOracleResultUsdc"
+   ],
+   "market": "4h4Dh3hCQ4havJppADjtDjfiWVVSSWnSHuWPLvQewstA",
+   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
+   "claimed": "world-crypto-coinbase",
+   "claims_uma": true,
+   "block_time": 1796509730,
+   "signer_is_the_known_key": true
+  },
+  {
+   "signature": "3Hrv6mUPzfRPtuQYPPARTTtWuwgdKL2vCWp4GZNUxMPiA714zPH5U48xueAgDmYjBDUpF48yiggUUGWAr1c3JDKX",
+   "instructions": [
+    "ResolveEventUsdc"
+   ],
+   "market": "5nXZgQnjhZ9tpwjxvknaHDMqdTv4B34c7QM84fRarnu1",
+   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
+   "claimed": "world-sports-skysports",
+   "claims_uma": true,
+   "block_time": 1796498979,
+   "signer_is_the_known_key": true
+  },
+  {
    "signature": "375XhQz1a155ioes1e4zbSgavBG5Aaajm37pGnFJZdWPiZTKqXydU78oSrSjqCHguYCYYR6feYXCiWGUd82gm96H",
    "instructions": [
     "SubmitOracleResultUsdc"
@@ -443,56 +479,19 @@
    "claims_uma": true,
    "block_time": 1794529927,
    "signer_is_the_known_key": true
-  },
-  {
-   "signature": "3MfLGX9KbBquhkgRV9hKefQEfMh8Zxz6DHbC4qCDZ6mSjxoT7Nns1cYJZbgXWbt9f91f2CK33mrXrbQGX3AYFmxU",
-   "instructions": [
-    "ResolveEventUsdc"
-   ],
-   "market": "BYqu3dEezt8K18aJ2QXwin4kYFtuyDTqTiBnbLJJ9LoE",
-   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
-   "claimed": "world-finance-reuters",
-   "claims_uma": true,
-   "block_time": 1794529923,
-   "signer_is_the_known_key": true
-  },
-  {
-   "signature": "4kVMKRGwnjNWSqxxi5SBw5TzPP8oP5CS88f3rkxmnZbT9ea8oLrP7eye4xbqbPWvVi7uXHc3vMymCkS94UEZNzdz",
-   "instructions": [
-    "ResolveEventUsdc"
-   ],
-   "market": "CNJvQmCHEqjsnkoJpavr7oHgFMAurLuddjUWeKfkdzPF",
-   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
-   "claimed": "world-crypto-coingecko",
-   "claims_uma": true,
-   "block_time": 1794526504,
-   "signer_is_the_known_key": true
-  },
-  {
-   "signature": "qZqprTETL8GRhu6C2jrLZvifykk9CQNuSkKQgnqFVeuB3q5mexcpW3fgZbFqZzmQax18uKazsSuFSdAG6zFWbVg",
-   "instructions": [
-    "SubmitOracleResultUsdc"
-   ],
-   "market": "6KSnFtYcQbtaVhVuk9v8uKEEM2ymAZZsHr6bpHxbiz6i",
-   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
-   "claimed": "world-finance-reuters",
-   "claims_uma": true,
-   "block_time": 1794526374,
-   "signer_is_the_known_key": true
   }
  ],
  "seen": [
-  "375XhQz1a155ioes1e4zbSgavBG5Aaajm37pGnFJZdWPiZTKqXydU78oSrSjqCHguYCYYR6feYXCiWGUd82gm96H",
-  "4nhrsrLCVHgLRiac1puJB1XnsPWvzRkw1EhsmK552angbRvqNCiyxBD3a1Dgt6mHbsGhybqyrytU9ER7sx1BnEkJ",
-  "2FrK3bDVWsDg3XPYRRuKF53QKLkWpGiVqk5RzG62h6CdFA2BB5PC3LkFBvaHR7mAYoaNRSKdZZNg9PJZiVwbPpWH",
-  "KbV7vy7bETnSCcJEPAoeZjb21RdQ6GrEgGNpw6ewzMXmbK5fmVanhfWfqTsZLRya9mh4u2JmdzbmUmesurg45Ns"
+  "3WyYZBEkzbKq95aMFyfS22dDUr55nNZZFK7P8VLbEj9T3hZDK3PAXXfx7aUb79vjPqgzrY5eYybUhNv9AzTFL8d9",
+  "4VbJacNCWKcaByhsYXirsusN5P1qYxNeSJD3GsVBsvamVrmiUBQDiCis8zQ35aX3i6XxJmYHJ57HydPWLBfHhUKp",
+  "3Hrv6mUPzfRPtuQYPPARTTtWuwgdKL2vCWp4GZNUxMPiA714zPH5U48xueAgDmYjBDUpF48yiggUUGWAr1c3JDKX"
  ],
- "runs": 250,
- "transactions_read": 1567,
- "checked_at": "2026-12-05T19:19:00+00:00",
+ "runs": 251,
+ "transactions_read": 1570,
+ "checked_at": "2026-12-06T01:44:09+00:00",
  "endpoint": "Solami RPC",
  "new_this_run": {
-  "transactions": 4,
+  "transactions": 3,
   "settlements": 3
  }
 }
