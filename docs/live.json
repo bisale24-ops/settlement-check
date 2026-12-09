@@ -482,16 +482,16 @@
   }
  ],
  "seen": [],
- "runs": 258,
+ "runs": 259,
  "transactions_read": 1570,
- "checked_at": "2026-12-09T00:47:37+00:00",
+ "checked_at": "2026-12-09T12:51:36+00:00",
  "endpoint": "Solami RPC",
  "new_this_run": {
   "transactions": 0,
   "settlements": 0
  },
  "last_error": {
-  "at": "2026-12-09T00:47:37+00:00",
+  "at": "2026-12-09T12:51:36+00:00",
   "what": "could not list signatures: ChainError"
  }
 }
