@@ -1,6 +1,54 @@
 {
  "settlements": [
   {
+   "signature": "4TsByhC6JrrUyQkR2Ai5WazYRJtsCjE48ke74WChmLxbhT4CemHWG8eLqqiRJrAksZBzFdLomnwXWf42z5HY3wtg",
+   "instructions": [
+    "ResolveEventUsdc"
+   ],
+   "market": "HnNjcSSnvdK5VuzYKa7g8Fh4LFr1raVju2JFN2uA1oeN",
+   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
+   "claimed": "world-sports-skysports",
+   "claims_uma": true,
+   "block_time": 1797206392,
+   "signer_is_the_known_key": true
+  },
+  {
+   "signature": "4Xvf5kKah27E3UeB8PHX4EH1begCfuKeBirDwAHXUkU6yeu9sCnmJHvodw6d9PYQ4ktVewnyGnBB8JCDvj26KQv5",
+   "instructions": [
+    "SubmitOracleResultUsdc"
+   ],
+   "market": "HnNjcSSnvdK5VuzYKa7g8Fh4LFr1raVju2JFN2uA1oeN",
+   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
+   "claimed": "world-sports-skysports",
+   "claims_uma": true,
+   "block_time": 1797202792,
+   "signer_is_the_known_key": true
+  },
+  {
+   "signature": "5GThuG5B4HUGLQyNFu3L8pSRcz3Ttx7hdPfr2wX2QnkEnKyomKeTWHrLTbfHzgfotrokXng3XQKNAUkYXyxPxypm",
+   "instructions": [
+    "ResolveEventUsdc"
+   ],
+   "market": "5AvsYeFeJrocMqRqNWTiVZFUqCrHXRNZge5ss5i5bgcw",
+   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
+   "claimed": "world-mma-sofascore",
+   "claims_uma": true,
+   "block_time": 1797193785,
+   "signer_is_the_known_key": true
+  },
+  {
+   "signature": "57F3x96Qi2JSzEcJjFtg1gsqWLBnspzKdamSj5PDqewLM3A735RmYxJccBfAcDMRJt2gQ65JjtECdqPHhcpaFpqs",
+   "instructions": [
+    "SubmitOracleResultUsdc"
+   ],
+   "market": "5AvsYeFeJrocMqRqNWTiVZFUqCrHXRNZge5ss5i5bgcw",
+   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
+   "claimed": "world-mma-sofascore",
+   "claims_uma": true,
+   "block_time": 1797190184,
+   "signer_is_the_known_key": true
+  },
+  {
    "signature": "3WyYZBEkzbKq95aMFyfS22dDUr55nNZZFK7P8VLbEj9T3hZDK3PAXXfx7aUb79vjPqgzrY5eYybUhNv9AzTFL8d9",
    "instructions": [
     "ResolveEventUsdc"
@@ -431,68 +479,45 @@
    "claims_uma": true,
    "block_time": 1794612623,
    "signer_is_the_known_key": true
-  },
-  {
-   "signature": "3TffQF3KMzn5zp23CKxPxsfSttqrynfCAyVQAyyEHJDhbFPSxSMJ3eEe1w98RFNJyEV2hNcpcQfYfNv1dx4xaVJ5",
-   "instructions": [
-    "ResolveEventUsdc"
-   ],
-   "market": "y2ui1V6njAgaTbxaqpZeBZTY3m9qgj2bSY2KQH4VzSe",
-   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
-   "claimed": "world-sports-fifa",
-   "claims_uma": true,
-   "block_time": 1794599990,
-   "signer_is_the_known_key": true
-  },
-  {
-   "signature": "38qjzt13srJXutLcBjvDCBfGdn48c4TpHcHX3jNxCUvBBFCdmXG9jPG4nyydjAn5b9fXDYN8gMwTJnh2eBiauUeE",
-   "instructions": [
-    "SubmitOracleResultUsdc"
-   ],
-   "market": "y2ui1V6njAgaTbxaqpZeBZTY3m9qgj2bSY2KQH4VzSe",
-   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
-   "claimed": "world-sports-fifa",
-   "claims_uma": true,
-   "block_time": 1794596389,
-   "signer_is_the_known_key": true
-  },
-  {
-   "signature": "59WKznBpJHvBFvSS3qNhN55j3SRW43butAZ8nZNv1EmUs5DMnL9rZA92QbLFBtk1xSsngpkrVwbVXdCnM3Xg2SCo",
-   "instructions": [
-    "ResolveEventUsdc"
-   ],
-   "market": "6KSnFtYcQbtaVhVuk9v8uKEEM2ymAZZsHr6bpHxbiz6i",
-   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
-   "claimed": "world-finance-reuters",
-   "claims_uma": true,
-   "block_time": 1794529975,
-   "signer_is_the_known_key": true
-  },
-  {
-   "signature": "4zGdye1EmHZd7XhArjQZxWwP5xcWy1sbHBZYMxXg3Wera4du5W3xKTN5A3gJsnTqDn9RLAVCL6fa6J4PMnD3NCi6",
-   "instructions": [
-    "ResolveEventUsdc"
-   ],
-   "market": "CPEH1HiCWFFXd1vNMS8zCwQAHXsfmDQcyaWfDovBjX2z",
-   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
-   "claimed": "world-finance-reuters",
-   "claims_uma": true,
-   "block_time": 1794529927,
-   "signer_is_the_known_key": true
   }
  ],
  "seen": [
-  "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"
+  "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"
  ],
- "runs": 265,
- "transactions_read": 1630,
- "checked_at": "2026-12-13T08:39:28+00:00",
+ "runs": 266,
+ "transactions_read": 1659,
+ "checked_at": "2026-12-14T01:01:08+00:00",
  "endpoint": "Solami RPC",
  "new_this_run": {
-  "transactions": 4,
-  "settlements": 0
+  "transactions": 29,
+  "settlements": 4
  }
 }
