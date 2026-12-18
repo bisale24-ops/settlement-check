@@ -482,15 +482,14 @@
   }
  ],
  "seen": [
-  "3svnM9T8x1B3GCUEZtHXX89NJ4HKhEFhdDE1HNeg6DBSnBhztzC2ypPxJcZ76ZRffzi8ZbuUkAYvz7KNpxAXoj6F",
-  "2hAi4MvCVDZC2f6F4v3JnLXAgerxYopsoscBBqFeWMeTeQSgse2MzZJrvi1yLtVWHn2UiPGUgJiP3k8saqkLghSM"
+  "3svnM9T8x1B3GCUEZtHXX89NJ4HKhEFhdDE1HNeg6DBSnBhztzC2ypPxJcZ76ZRffzi8ZbuUkAYvz7KNpxAXoj6F"
  ],
- "runs": 275,
+ "runs": 276,
  "transactions_read": 1763,
- "checked_at": "2026-12-17T22:50:48+00:00",
+ "checked_at": "2026-12-18T02:25:16+00:00",
  "endpoint": "Solami RPC",
  "new_this_run": {
-  "transactions": 1,
+  "transactions": 0,
   "settlements": 0
  }
 }
