@@ -1,6 +1,18 @@
 {
  "settlements": [
   {
+   "signature": "5NJPzKrkZpVrWTiZCJENsG65gKpmS5k4K6fDSG75Xm7aoiF1vBuXJRroGkWCRwR4UUPQCTCk3BKaQw2nH9JLvjgs",
+   "instructions": [
+    "SubmitOracleResultUsdc"
+   ],
+   "market": "CUWr74CqrThxQaSPxMH2XsDLtNJgJXuKyKiCpTuEW7X8",
+   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
+   "claimed": "world-sports-espn",
+   "claims_uma": true,
+   "block_time": 1797789567,
+   "signer_is_the_known_key": true
+  },
+  {
    "signature": "4TsByhC6JrrUyQkR2Ai5WazYRJtsCjE48ke74WChmLxbhT4CemHWG8eLqqiRJrAksZBzFdLomnwXWf42z5HY3wtg",
    "instructions": [
     "ResolveEventUsdc"
@@ -467,34 +479,18 @@
    "claims_uma": true,
    "block_time": 1794616224,
    "signer_is_the_known_key": true
-  },
-  {
-   "signature": "3ZZFNdmuoX2ABU9HVa3C3xxB2UpZuLpEb8mVwZaf3F6MknUkt6f3sM9ZxTxukhmb7vhJ9douvfCxWSw1BHNHEtWT",
-   "instructions": [
-    "SubmitOracleResultUsdc"
-   ],
-   "market": "HE3txZbVjw8Zq2QRCHYSRs6epfeFmRXHU6jLnDGjMb6t",
-   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
-   "claimed": "https://www.bloomberg.com,https://www.reuters.com",
-   "claims_uma": true,
-   "block_time": 1794612623,
-   "signer_is_the_known_key": true
   }
  ],
  "seen": [
-  "4bX31QGZmVPY7ummt2MndW6HzYq3EUvAESmJzGDhtze9vaMp2LS4xGsZs3Z1TAhEWuopdNgUJLvKpS5H7JU9HccC",
-  "58ApzrHXnWCrnFXZPCrj3B3a3nv21KaBbwefaa8DdbxHo9br399X4iNVnYfu6Qbi7PTpqUiwCBfzJontuRvxVyhm",
-  "3TiZFxpVvpTn6bH3NSahr7fVP6kS3TSngGxskFL3Rargr2tmnU8WRcW8VJ3cCtrWnJh8YCK59jjxCno4T34JMcsx",
-  "32kFk8L8uR6Jet6FUA3E3XsuBcMqVjK3ZtsSTE6gNnRSeeQnb5okXwXKSaGaBKpnEKakcekhqbkYTpwxp6zNUJfV",
-  "363Bvsrwage8CA7tm5wTmeW3CTfo7RKgE6NhnC4i3L8ZmCHrxjRPkeH8keTdqrdrbpHxHTQ27ev2917sBWqQ2wRo",
-  "bcJ5RMFfosiCps78JZ7K3gse7KqvK36tfYkN5LhBtfzdFFhftaJiZeafkQfKLN4CEdCG2zUgYNbwwYKyNJcUXoU"
+  "5NJPzKrkZpVrWTiZCJENsG65gKpmS5k4K6fDSG75Xm7aoiF1vBuXJRroGkWCRwR4UUPQCTCk3BKaQw2nH9JLvjgs",
+  "4bX31QGZmVPY7ummt2MndW6HzYq3EUvAESmJzGDhtze9vaMp2LS4xGsZs3Z1TAhEWuopdNgUJLvKpS5H7JU9HccC"
  ],
- "runs": 287,
- "transactions_read": 1820,
- "checked_at": "2026-12-20T13:26:07+00:00",
+ "runs": 288,
+ "transactions_read": 1821,
+ "checked_at": "2026-12-20T18:29:24+00:00",
  "endpoint": "Solami RPC",
  "new_this_run": {
-  "transactions": 6,
-  "settlements": 0
+  "transactions": 1,
+  "settlements": 1
  }
 }
