@@ -1,6 +1,19 @@
 {
  "settlements": [
   {
+   "signature": "4dSYEiuziJDLqN3G8UEvPdtaWbLzKe9cKXsSZkpHMpJfScEKqSZ6CM3WCpqHmdW4o1ZXCJsiTUAvrsxYd95fw2Rc",
+   "instructions": [
+    "ResolveEventUsdc",
+    "SubmitOracleResultUsdc"
+   ],
+   "market": "6ZwQzLR8LyUjLj8JhvCqCbDnoydPtYCTx7FBH6JNtRL",
+   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
+   "claimed": "world-sports-skysports",
+   "claims_uma": true,
+   "block_time": 1797881409,
+   "signer_is_the_known_key": true
+  },
+  {
    "signature": "3EZprsNxrpBqzpLxFJYt3cjb1W7uomC4NeKDPhb5fkUsyzAMKBEyycmKB9iNDM6du7p94ZHiAEJPi4Ly9rNgSHzm",
    "instructions": [
     "ResolveEventUsdc"
@@ -467,33 +480,21 @@
    "claims_uma": true,
    "block_time": 1795210180,
    "signer_is_the_known_key": true
-  },
-  {
-   "signature": "5Wq4YfrfPoGHAKJXwNmXbYNiAn71Jh8ZxUCDbnph66v9XptyypSbFrGaUHMEem7kMBz5EJx2VSFCdQmpCynkUYAU",
-   "instructions": [
-    "SubmitOracleResultUsdc"
-   ],
-   "market": "GXh9iztJTm5v6qDWnR4YcKHbSc3AUZ2VEMGfKEegd92V",
-   "signer": "664h8sZvGwUx4hfqWYrewwvC7wenbKPTCFQTKZx5ghbR",
-   "claimed": "world-gaming-ign,world-gaming-polygon,world-entertainment-variety",
-   "claims_uma": true,
-   "block_time": 1795206579,
-   "signer_is_the_known_key": true
   }
  ],
  "seen": [
-  "43SdYpH7nmiDEFcX8Gyx9mSXZt4ncZbrN8k48SVM32XXMQXTNbg2cdrPi9bTnJ92fHheJbYeKnDQNK2YHqmDKJxa",
-  "UNJwfQdaLWDCAvQVEvGSEdq23kknF5RnufWQYsCprMpKCczRYB172a1agkkR3jFF2xSgaBhzMxm7bbjH41yWb7c",
-  "4eikeLGU8Vo6dagdVayQkhBFrWQZ7UeUoeJh3M1DkDLQzH84JjS2NqVgUx6aP1b4AU9J3g8Kvphrzz4F49zuCKBW",
-  "gVirqB1g9VQJahKQoY5AywYitXhUKgsXUb9NBEWoxxDfsh46wsu57DA5ZvyWs8soqqeQSPsforfLxEy6wjZZVbi",
-  "2emNEQ3X4zzvmLWhT1ba9BGX1ofvm6CJjyGZaAGr18jdVPmh8xe6tVumHrEp4jRHzy9PTMiFmSgLcscip7E19ohd"
+  "44ASLUU9vzw3qZBGkYWXYez6DoZNAsCXqhEHZTTqNDwtG2LRfGJQ1omwEzBn1HAxupMwRY4Y5vcUeWtgXoSgXX7q",
+  "5TutcudhFcykxUnRkVJ7Y2p6P8TRHsNurj8Ma1JEuXCYPjsfLC1RweyfRyq2Gf3HBnii2W2X2TUXUQngYPJY2mr2",
+  "3BkXcjBJxnuHhR5e7UVTf5AZNAVV6ERR2miaD5g1dVYcDKD5NvawxZ9bUgjr6GV2oo8UxqY7RCY2vygkJtnEBA14",
+  "td3rhQq6bmLe2ifR44byXKEjFyK2ZQojdxhAU1X35LnTGdRjtGU4bLDmTkrfGg9rBP8TNV5kt1jzpbR5TcDQ2hT",
+  "4dSYEiuziJDLqN3G8UEvPdtaWbLzKe9cKXsSZkpHMpJfScEKqSZ6CM3WCpqHmdW4o1ZXCJsiTUAvrsxYd95fw2Rc"
  ],
- "runs": 292,
- "transactions_read": 1887,
- "checked_at": "2026-12-21T19:04:25+00:00",
+ "runs": 293,
+ "transactions_read": 1892,
+ "checked_at": "2026-12-22T01:29:56+00:00",
  "endpoint": "Solami RPC",
  "new_this_run": {
   "transactions": 5,
-  "settlements": 0
+  "settlements": 1
  }
 }
