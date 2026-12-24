@@ -483,16 +483,23 @@
   }
  ],
  "seen": [
-  "5KNayf9HCthEYNg9Rt58CLP1JMQskp3w5k1piNxBxPiHRaUb2TXiQeADR28AfmqSUwn87YzRryZGQLFpYqm8zck2",
-  "Ljzctc1M261EzLTjeyjGLfYz6EGigEqwpaqQ2ZVUz41jtwmREaMQ77jmPmGGZVFM94c3DStiw8BpNJA3QKan9yZ",
-  "2wH2Qj6TgJKHmoCa4vmVazi6PDR9exRwCZzqpwy9KsHh2XyCmBsvyi3GHnpCLhLMkEGs16vVBvxwT3eZAXKgdX7Y"
+  "5RAyLudfT6UkfFdv1picrEKGjDyBGMHKyqhgjpEGxB22QnubjykymiBTfbKkMvEazbAQXzin8iyiUZno48TqRTPd",
+  "2p66v72cf9ZFjv4K8tBCprX3ZSc3ZuYuNL6S6NxgXmbdWrs83RUyJj8hZLMzZqs6uqEp3uniZWDrVR9VrVnbGfjR",
+  "3ons2wNfLximCMmmLH4y6bUjbbje4HtyuEXu66vqA3xCjPJrJ6pmZ22SGQzA4ppmsMmEzS9Y5ia8iva3P2UnDGTu",
+  "5GsHRv4H6iRaHdZuivSU1wtHDuq4tbBnMvgTUx16jcnPXNsHz2diLujUk1MLBfdcHcvdv9osLuDNmrUFXscMnggB",
+  "5QiZF5DtcpfZBxzN93RBfpDXqtS3Z1cHEhqo4s6PNcoWLaES1nQ3uXn2SzYJ26ZeqnRNoER9MLeUuiqQJBdAuFq6",
+  "kQNyLctSgm2Zmwy3cmG7aS8yYZwixVDX7hD9DBZGuLdXujBg9NWnMpnXfQkT4jWUaTm8stPfcQVQ1xapQYGCTA7",
+  "4m3gq8AEo1uhd4ib7Pkwv68Uswzkk9Y99Jyv2tEGaQBQKP6RUYMbJHWVhh6w49CmT7q1iYJjDxzwH94kJpRtysyg",
+  "3fLd61oHS4NxJavpGfFmdzZcW5LrRA2z4JmuvxwopNDiJC6v22WCrJBB8i5q4UeKe97eMKD7PahwHne1x3fs7QP8",
+  "5GNcRrWEko5AQHyfSRRPb9LtX29JJMjZyN6VYaYwCTfanH1RR9bGcFi9gdqxQerTASAmVVPi8gNJJ8JAoh1LJVQ8",
+  "4fUZ86b8xk1Fei6C5wHftSQdLCJqehQxn8WFkX9Uaz23Uz4CP8626ssGMrx4pzkMqCBwGfryVCwYJkj3cTQW48wk"
  ],
- "runs": 301,
- "transactions_read": 1935,
- "checked_at": "2026-12-24T03:21:35+00:00",
+ "runs": 302,
+ "transactions_read": 1945,
+ "checked_at": "2026-12-24T11:35:25+00:00",
  "endpoint": "Solami RPC",
  "new_this_run": {
-  "transactions": 2,
+  "transactions": 10,
   "settlements": 0
  }
 }
