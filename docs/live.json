@@ -482,15 +482,13 @@
    "signer_is_the_known_key": true
   }
  ],
- "seen": [
-  "3zwJ9cDNxJXQDquar9C8WNHNZCu5xCgdGyENvAbXiTo63VVxHCg2SwbrB8j9Jk2euPJqw2A8hxUhbUdHyijgvK6d"
- ],
- "runs": 320,
+ "seen": [],
+ "runs": 321,
  "transactions_read": 2122,
- "checked_at": "2026-12-29T03:00:26+00:00",
+ "checked_at": "2026-12-29T11:10:04+00:00",
  "endpoint": "Solami RPC",
  "new_this_run": {
-  "transactions": 1,
+  "transactions": 0,
   "settlements": 0
  }
 }
