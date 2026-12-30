@@ -483,9 +483,9 @@
   }
  ],
  "seen": [],
- "runs": 325,
+ "runs": 326,
  "transactions_read": 2143,
- "checked_at": "2026-12-30T16:12:49+00:00",
+ "checked_at": "2026-12-30T22:11:06+00:00",
  "endpoint": "Solami RPC",
  "new_this_run": {
   "transactions": 0,
