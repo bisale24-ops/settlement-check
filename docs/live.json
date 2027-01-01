@@ -1,6 +1,30 @@
 {
  "settlements": [
   {
+   "signature": "3pFNBAwtteQq84eN5M8zQGXAMC2A7QzXZcVnhBZbYWvbSNkJ8E3bvyrQkWowVwvBZWheAp3uhkCEudjNcYUqc4ES",
+   "instructions": [
+    "ResolveEvent"
+   ],
+   "market": "CfGvLVSf5jnUoFCX2bTbsYANgVCtb6DiztHPSkc39yjq",
+   "signer": "6Wf5Whd6tqN5cfLcfZBPS3rzMfC2h415jL6qfLcrkm4L",
+   "claimed": "world-crypto-coinmarketcap,world-crypto-coingecko,world-crypto-coinbase",
+   "claims_uma": false,
+   "block_time": 1798824541,
+   "signer_is_the_known_key": false
+  },
+  {
+   "signature": "2Y8w4SQSPB9S5KHfh4Nuee6ZCEyYkw6tFNgiww9Bd2jE7AcQ6yVAdn2ew7WpzetYr5PcCV2bQT9pgauXdmKS81mZ",
+   "instructions": [
+    "SubmitOracleResult"
+   ],
+   "market": "CfGvLVSf5jnUoFCX2bTbsYANgVCtb6DiztHPSkc39yjq",
+   "signer": "6Wf5Whd6tqN5cfLcfZBPS3rzMfC2h415jL6qfLcrkm4L",
+   "claimed": "world-crypto-coinmarketcap,world-crypto-coingecko,world-crypto-coinbase",
+   "claims_uma": false,
+   "block_time": 1798817341,
+   "signer_is_the_known_key": false
+  },
+  {
    "signature": "5EJy9LNZ9wVf62GuwHZFvksNi2xo1uuezBmiCD32eT9vJffAYSGbV2ADkUcjRg8R7ZYVTPv7nCU3iUnFYbraasYi",
    "instructions": [
     "ResolveEvent"
@@ -455,48 +479,24 @@
    "claims_uma": true,
    "block_time": 1798395417,
    "signer_is_the_known_key": false
-  },
-  {
-   "signature": "4RZcu6w1oXeV9DP2VFcmog6ZjfLZWrhQGpnhhYy6xbLi3nxrigYXsSd7ssGWqJBCSgjNxbZcLtajskenkqEoid5c",
-   "instructions": [
-    "ResolveEventUsdc"
-   ],
-   "market": "5A159qukwY1rCj7FC37FfxV1W1pgXf8dyYRgLojWCgvs",
-   "signer": "6Wf5Whd6tqN5cfLcfZBPS3rzMfC2h415jL6qfLcrkm4L",
-   "claimed": "world-sports-fifa",
-   "claims_uma": true,
-   "block_time": 1798395417,
-   "signer_is_the_known_key": false
-  },
-  {
-   "signature": "2zkk1VtymvyMagCyZPKxucGgeUVBrxCyWZb7mn8FstFdgf1PCT6JLyRasoHTHLvrd42FW8j1zUb7EdzeVtHz2GeG",
-   "instructions": [
-    "SubmitOracleResultUsdc"
-   ],
-   "market": "EA8yAVSCSuWmvfUHRqZEScAZUx6bP126eEbNrunme5dH",
-   "signer": "6Wf5Whd6tqN5cfLcfZBPS3rzMfC2h415jL6qfLcrkm4L",
-   "claimed": "world-mma-sofascore",
-   "claims_uma": true,
-   "block_time": 1798395416,
-   "signer_is_the_known_key": false
   }
  ],
  "seen": [
-  "5EJy9LNZ9wVf62GuwHZFvksNi2xo1uuezBmiCD32eT9vJffAYSGbV2ADkUcjRg8R7ZYVTPv7nCU3iUnFYbraasYi",
-  "54ah6CFhdWQLwbVmmorNWtWUcS1k92YZauesC3YzxZMqqKKMWCq6XFAGaKoFz76XkwdU8HaFooPT6FRSGteasTU6",
-  "3ZTTSFShfUXdT3cAXQ4p4HmD9jVQNaLrQ5i4Z18cZcZmGBLjQH7S4JUmsUtxsx7bDjKknM3ajGDa7q3tgfrwUuGX",
-  "64jCHMWc9VhdJJfjhh5zPQgNpqwAFVsVffb1kCsWRpYJmGwQECqD965kWnipEavGhTyEvmVKnaoEmLQ9nwDugsU9",
-  "2rSDJi8jieXXEi4iTjbAX1nx4ixQUEouuipp8WDSFKy8ZNXS5imzcVzXvACjE8PRMKp2NqRq1QAC9P883mvfVdK5",
-  "5SD6oAnqG3G44sRrokZcCMzX8nfk8CArWqevcM76CxXfw3oZ2ZD2VaBQtjx9tCGDwgYBUudym47KjM46FHo3zH5W",
-  "41qfR2ovFsNfABX9VsgrHzyWpXFmYm3oR9oeEk3EP7VnRDNow9ns3C4PbXi8kQM4LMwyZwPymDhSHfq9so66kuEa",
-  "3ASa2ScHgQ9B5QPV8EwFtpRm6dE3QHrynE8HcFkb3cnFCcAECPAUva3xKr3LMmKkNRSzjHgkXH7CjaBtbWgo2THR"
+  "3pFNBAwtteQq84eN5M8zQGXAMC2A7QzXZcVnhBZbYWvbSNkJ8E3bvyrQkWowVwvBZWheAp3uhkCEudjNcYUqc4ES",
+  "3j9L5YorcnB42X8sWcdG8ZbFkiQVFRohgxoLmfJAQMNXHEe5AtP5JYj88wrFPC6xoPx5fNi54SjvnxcGWiqDCiJm",
+  "5NL3eFMS8TYZkcHUf2aqWR9VXxyQ31witmqL5GRSN3pDYSoCTvWJrDAPCeReEVYsvsVo82H18JSzyfrdtfghBsCP",
+  "2nRaoDNjBrof3rV3tb9WaRVYUaXiuX1PRyovwTGsg5F1UvqnUipE1p1eivhnzx3osTpVBBjQUgQFMkL5aJ4pEnma",
+  "2Y8w4SQSPB9S5KHfh4Nuee6ZCEyYkw6tFNgiww9Bd2jE7AcQ6yVAdn2ew7WpzetYr5PcCV2bQT9pgauXdmKS81mZ",
+  "36wssvFgNNVYp5kbLkEfqHFMrQcRcS21jw9kKCNwDbUKyqjtn3yz5NRUAf5nyksHteZQ5fXsDuTiUjmoYB6XZw33",
+  "28tPFE7VhaHNtsr5GEKmy4fpuadYceLqYPxrk3FNzHCw89VEs695xwcF8WcznDUBSoMLrunPEw53FGLsFmkKFejc",
+  "5UJ9XtUwXtbSbQ69XjVZjVqnmGC7hUDPdHEQDg6SkomYKFGMjpD7jomCyiv95M9TH7vvikvR46z1CFDgTvtnt7nG"
  ],
- "runs": 331,
- "transactions_read": 2232,
- "checked_at": "2027-01-01T08:27:50+00:00",
+ "runs": 332,
+ "transactions_read": 2240,
+ "checked_at": "2027-01-01T17:30:18+00:00",
  "endpoint": "Solami RPC",
  "new_this_run": {
   "transactions": 8,
-  "settlements": 4
+  "settlements": 2
  }
 }
